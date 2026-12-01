@@ -39,13 +39,13 @@ dependencies {
 	devOnlyNonPublishable(rfg.deobf("curse.maven:cofh-lib-220333:2388747"))
 
 	// Optional compat (@Mod after: / Loader.isModLoaded)
-	compileOnly("com.github.GTNewHorizons:Applied-Energistics-2-Unofficial:rv3-beta-1103-GTNH:dev") { transitive = false }
+	compileOnly("com.github.GTNewHorizons:Applied-Energistics-2-Unofficial:rv3-beta-1105-GTNH:dev") { transitive = false }
 	compileOnly("com.github.GTNewHorizons:BuildCraft:7.2.2:dev") { transitive = false }
-	compileOnly("com.github.GTNewHorizons:ForestryMC:4.12.2:dev") { transitive = false }
-	compileOnly("com.github.GTNewHorizons:NotEnoughItems:2.9.12-GTNH:dev") { transitive = false }
+	compileOnly("com.github.GTNewHorizons:ForestryMC:4.12.3:dev") { transitive = false }
+	compileOnly("com.github.GTNewHorizons:NotEnoughItems:2.9.23-GTNH:dev") { transitive = false }
 	compileOnly("net.industrial-craft:industrialcraft-2:2.2.828-experimental:dev") { transitive = false }
 
 	// DSU / modern 1.7.10 runtime (not published)
-	runtimeOnlyNonPublishable("com.github.GTNewHorizons:GTNHLib:0.12.10:dev")
-	runtimeOnlyNonPublishable("com.github.GTNewHorizons:Hodgepodge:2.8.4:dev") { transitive = false }
+	runtimeOnlyNonPublishable("com.github.GTNewHorizons:GTNHLib:0.12.13:dev")
+	runtimeOnlyNonPublishable("com.github.GTNewHorizons:Hodgepodge:2.8.15:dev") { transitive = false }
 }
